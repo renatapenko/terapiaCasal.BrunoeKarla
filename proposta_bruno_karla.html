@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Proposta Terapêutica — Dr. Bruno & Dra. Karla</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,300;1,300;1,400&display=swap');
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #faf8f5; font-family: 'Inter', sans-serif; color: #2a1f14; max-width: 700px; margin: 0 auto; }
+  .hero { background: #1e1710; padding: 5rem 3rem 4rem; text-align: center; }
+  .orn { color: #c9a96e; font-size: 16px; letter-spacing: 12px; display: block; margin-bottom: 2rem; }
+  .eyebrow { font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: #c9a96e; font-weight: 400; margin-bottom: 1.5rem; }
+  .hero-names { font-size: 44px; font-weight: 300; color: #faf8f5; font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; line-height: 1.2; margin-bottom: 1.5rem; }
+  .gold-line { width: 50px; height: 1px; background: #c9a96e; margin: 1.75rem auto; }
+  .hero-sub { font-size: 16px; color: #c9b89a; font-weight: 300; line-height: 1.85; max-width: 440px; margin: 0 auto; }
+  .sec { padding: 3rem; border-bottom: 1px solid #e4ddd4; }
+  .sec-label { font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: #9a8570; margin-bottom: 2rem; text-align: center; font-weight: 400; }
+  .lead { font-size: 18px; font-weight: 300; line-height: 1.8; color: #2a1f14; font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; text-align: center; max-width: 520px; margin: 0 auto 1.75rem; }
+  .body { font-size: 15px; font-weight: 300; line-height: 1.9; color: #3d2f20; text-align: center; max-width: 500px; margin: 0 auto; }
+  .structure-box { background: #f4f0ea; border: 1px solid #e4ddd4; border-radius: 4px; padding: 1.5rem 2rem; max-width: 480px; margin: 2rem auto 0; }
+  .structure-title { font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: #9a8570; margin-bottom: 1.25rem; font-weight: 400; }
+  .structure-row { display: flex; justify-content: space-between; align-items: center; padding: 8px 0; border-bottom: 1px solid #e4ddd4; font-size: 14px; font-weight: 300; color: #3d2f20; }
+  .structure-row:last-child { border-bottom: none; }
+  .structure-num { font-size: 20px; font-weight: 300; color: #c9a96e; font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; }
+  .week-block { margin-bottom: 2.5rem; padding-bottom: 2.5rem; border-bottom: 1px solid #e4ddd4; }
+  .week-block:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+  .week-num { font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: #c9a96e; font-weight: 400; display: block; margin-bottom: 6px; }
+  .week-title { font-size: 22px; font-weight: 300; color: #2a1f14; font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; line-height: 1.3; margin-bottom: 1rem; }
+  .week-intro { font-size: 15px; font-weight: 300; line-height: 1.85; color: #3d2f20; margin-bottom: 1.25rem; }
+  .session-block { background: #f4f0ea; padding: 1.25rem 1.5rem; margin-bottom: 0.75rem; border-left: 2px solid #c9a96e; }
+  .session-label { font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; color: #c9a96e; font-weight: 400; margin-bottom: 0.5rem; }
+  .session-title { font-size: 16px; font-weight: 400; color: #2a1f14; margin-bottom: 0.5rem; font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; }
+  .session-desc { font-size: 14px; font-weight: 300; line-height: 1.75; color: #5a4535; }
+  .items-list { list-style: none; margin-top: 0.6rem; }
+  .items-list li { font-size: 14px; font-weight: 300; color: #5a4535; line-height: 1.65; padding: 3px 0 3px 16px; position: relative; }
+  .items-list li::before { content: "—"; position: absolute; left: 0; color: #c9a96e; }
+  .tool-badge { display: inline-block; font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; border: 0.5px solid #c9a96e; color: #9a7040; padding: 3px 10px; border-radius: 20px; margin-top: 0.75rem; font-weight: 400; }
+  .cont-box { background: #f4f0ea; border-radius: 4px; padding: 1.25rem 1.5rem; margin-top: 1rem; text-align: center; }
+  .cont-label { font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: #9a8570; font-weight: 400; margin-bottom: 6px; }
+  .cont-text { font-size: 15px; font-weight: 300; color: #3d2f20; line-height: 1.75; }
+  .gift-sec { background: #1e1710; padding: 3.5rem 3rem; text-align: center; }
+  .gift-orn { color: #c9a96e; font-size: 16px; letter-spacing: 12px; display: block; margin-bottom: 1.5rem; }
+  .gift-title { font-size: 26px; font-weight: 300; color: #faf8f5; font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; line-height: 1.4; margin-bottom: 1rem; }
+  .gift-body { font-size: 15px; font-weight: 300; color: #c9b89a; line-height: 1.85; max-width: 460px; margin: 0 auto; }
+  .incl-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: #e4ddd4; border: 1px solid #e4ddd4; border-radius: 4px; overflow: hidden; max-width: 540px; margin: 0 auto; }
+  .incl-cell { background: #faf8f5; padding: 1.5rem; }
+  .incl-num { font-size: 34px; font-weight: 300; color: #c9a96e; font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; line-height: 1; margin-bottom: 6px; }
+  .incl-title { font-size: 14px; font-weight: 400; color: #2a1f14; margin-bottom: 5px; }
+  .incl-desc { font-size: 13px; font-weight: 300; color: #6b5540; line-height: 1.6; }
+  .price-sec { padding: 4rem 3rem; text-align: center; }
+  .price-label { font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: #9a8570; margin-bottom: 1.5rem; font-weight: 400; }
+  .price-main { font-size: 52px; font-weight: 300; color: #2a1f14; font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; line-height: 1; margin-bottom: 8px; }
+  .price-detail { font-size: 14px; font-weight: 300; color: #6b5540; margin-bottom: 6px; }
+  .price-parcel { font-size: 14px; font-weight: 300; color: #9a8570; font-style: italic; margin-bottom: 2rem; }
+  .decision-phrase { font-size: 20px; font-weight: 300; font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; color: #2a1f14; margin-bottom: 1.75rem; line-height: 1.5; }
+  .cta { display: inline-block; background: #1e1710; color: #c9a96e; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; padding: 18px 52px; text-decoration: none; font-weight: 400; }
+  .cta-note { font-size: 12px; color: #9a8570; margin-top: 1.25rem; font-weight: 300; font-style: italic; }
+  .closing { padding: 3rem; text-align: center; border-top: 1px solid #e4ddd4; }
+  .closing-quote { font-size: 17px; font-weight: 300; font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; color: #2a1f14; line-height: 1.85; max-width: 480px; margin: 0 auto; }
+  .footer { padding: 2rem 3rem; text-align: center; border-top: 1px solid #e4ddd4; }
+  .footer-name { font-size: 15px; font-weight: 300; color: #6b5540; font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; margin-bottom: 4px; }
+  .footer-title { font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: #9a8570; font-weight: 400; }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <span class="orn">— ✦ —</span>
+  <div class="eyebrow">Proposta terapêutica exclusiva</div>
+  <div class="hero-names">Dr. Bruno &amp; Dra. Karla</div>
+  <div class="gold-line"></div>
+  <p class="hero-sub">Vocês construíram uma vida extraordinária juntos. Este processo existe para que a conexão entre vocês seja à altura de tudo que são.</p>
+</div>
+
+<div class="sec">
+  <div class="sec-label">Sobre este acompanhamento</div>
+  <p class="lead">"Depois de anos juntos, deixamos de nos relacionar apenas um com o outro. Passamos a nos relacionar com interpretações. Com mágoas. Com versões que já não correspondem totalmente à realidade."</p>
+  <p class="body">Isso não é falha. É o que acontece quando dois mundos intensos dividem o mesmo espaço sem um mapa para navegar as diferenças. Este processo dá esse mapa a vocês — com profundidade, com cuidado, e com total respeito por quem cada um é.</p>
+  <div class="structure-box">
+    <div class="structure-title">Estrutura do processo</div>
+    <div class="structure-row"><span>Semanas de acompanhamento</span><span class="structure-num">11</span></div>
+    <div class="structure-row"><span>Sessões no total</span><span class="structure-num">16</span></div>
+    <div class="structure-row"><span>Sessões individuais — ele e ela</span><span class="structure-num">6</span></div>
+    <div class="structure-row"><span>Sessões em dupla</span><span class="structure-num">6</span></div>
+    <div class="structure-row"><span>Sessões bônus — presente a cada 15 dias</span><span class="structure-num">4</span></div>
+    <div class="structure-row"><span>Diagnósticos personalizados cruzados</span><span class="structure-num">3</span></div>
+  </div>
+</div>
+
+<div class="sec">
+  <div class="sec-label">O caminho — as primeiras 5 semanas</div>
+
+  <div class="week-block">
+    <span class="week-num">Semana 1 · 1 sessão · juntos</span>
+    <div class="week-title">O relacionamento que vocês realmente têm</div>
+    <p class="week-intro">Não o que contam para os outros. Não o que gostariam que fosse. O que é — com tudo que ficou bonito e tudo que ficou acumulado. A visão sistêmica não exclui nada, porque tudo foi como foi. Mas a história que foi contada até hoje não precisa ser contada para sempre.</p>
+    <div class="session-block">
+      <div class="session-label">Sessão conjunta — Dr. Bruno e Dra. Karla</div>
+      <div class="session-title">Desligamento, honra e novo começo</div>
+      <div class="session-desc">Protocolo terapêutico em quatro etapas:</div>
+      <ul class="items-list">
+        <li>Desligamento energético de todas as versões anteriores deste relacionamento</li>
+        <li>Honrar tudo o que aconteceu — o bom e o difícil</li>
+        <li>Desinstalar as projeções que cada um criou sobre o outro ao longo do tempo</li>
+        <li>Trabalhar novas referências — porque são as representações mentais que causam emoções, ações e reações</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="week-block">
+    <span class="week-num">Semana 2 · 2 sessões · individuais</span>
+    <div class="week-title">Como cada um se comunica — e como o outro recebe</div>
+    <p class="week-intro">A comunicação é a área mais prejudicada. Não porque vocês não falam — mas porque falam em frequências diferentes sem perceber. Esta semana trabalhamos isso individualmente com cada um, para depois cruzar os dados e entregar um diagnóstico preciso do casal.</p>
+    <div class="session-block">
+      <div class="session-label">Sessão individual — Dr. Bruno</div>
+      <div class="session-title">Diagnóstico de personalidade e padrão comunicativo</div>
+      <div class="session-desc">Uma hora de trabalho individual aprofundado integrando o diagnóstico Big Five ao mapa de comunicação. Entendemos como Bruno processa, reage e se expressa — e onde isso colide com Karla.</div>
+      <span class="tool-badge">Big Five</span>
+    </div>
+    <div class="session-block">
+      <div class="session-label">Sessão individual — Dra. Karla</div>
+      <div class="session-title">Diagnóstico de personalidade e padrão comunicativo</div>
+      <div class="session-desc">O mesmo processo com Karla. Ao cruzar os dois relatórios, entregamos um diagnóstico preciso de onde os ruídos acontecem — e um caminho concreto para que cada um fale de um jeito que o outro consiga realmente ouvir.</div>
+      <span class="tool-badge">Big Five</span>
+    </div>
+  </div>
+
+  <div class="week-block">
+    <span class="week-num">Semana 3 · 1 sessão · juntos</span>
+    <div class="week-title">O ciclo que ninguém escolheu — mas que os dois alimentam</div>
+    <p class="week-intro">Depois de anos juntos, vocês passaram a se relacionar com interpretações, com mágoas, com conclusões tiradas em momentos de dor. O problema hoje não é a falta de amor. É que ambos estão presos dentro de uma dinâmica que gera sofrimento.</p>
+    <div class="session-block">
+      <div class="session-label">Sessão conjunta — Dr. Bruno e Dra. Karla</div>
+      <div class="session-title">O funcionamento emocional da relação</div>
+      <div class="session-desc">Não buscamos culpados. Buscamos o padrão. Nesta sessão vocês vão:</div>
+      <ul class="items-list">
+        <li>Identificar o ciclo emocional que mantém os conflitos ativos</li>
+        <li>Diferenciar intenção de impacto emocional — o que um quis dizer e o que o outro sentiu</li>
+        <li>Compreender o que cada um faz que ativa emocionalmente o outro</li>
+        <li>Construir uma nova compreensão sobre o que realmente acontece entre vocês</li>
+      </ul>
+      <span class="tool-badge">Diagnóstico de ciclos emocionais</span>
+    </div>
+  </div>
+
+  <div class="week-block">
+    <span class="week-num">Semana 4 · 2 sessões · individuais</span>
+    <div class="week-title">O amor que eu dou não é o amor que você precisa receber</div>
+    <p class="week-intro">Muitas vezes duas pessoas se amam — e nenhuma delas se sente amada. Não porque falta amor. Porque cada uma aprendeu uma linguagem diferente para amar e ser amada. Quando isso não é compreendido, começam as interpretações: "eu faço tudo por você" — e os dois continuam se sentindo sozinhos.</p>
+    <div class="session-block">
+      <div class="session-label">Sessão individual — Dr. Bruno</div>
+      <div class="session-title">A linguagem do amor de Bruno — e de onde ela veio</div>
+      <div class="session-desc">Identificamos o que faz Bruno se sentir valorizado, respeitado e emocionalmente conectado. Mais do que descobrir a linguagem — entendemos de onde ela veio. E Bruno aprende a traduzir suas necessidades emocionais de um jeito que Karla consiga enxergar.</div>
+      <span class="tool-badge">Linguagens do amor · cruzamento de dados</span>
+    </div>
+    <div class="session-block">
+      <div class="session-label">Sessão individual — Dra. Karla</div>
+      <div class="session-title">A linguagem do amor de Karla — e de onde ela veio</div>
+      <div class="session-desc">O que faz Karla se sentir amada, importante, segura dentro da relação. De onde isso veio. E como traduzir suas necessidades para que Bruno consiga enxergá-las — sem adivinhar, sem errar, sem o silêncio que magoa.</div>
+      <span class="tool-badge">Linguagens do amor · cruzamento de dados</span>
+    </div>
+  </div>
+
+  <div class="week-block">
+    <span class="week-num">Semana 5 · 1 sessão · juntos</span>
+    <div class="week-title">A segurança que você procura no outro só você pode dar a si mesmo</div>
+    <p class="week-intro">Existe uma armadilha silenciosa dentro de muitos relacionamentos: acreditar que o outro tem a responsabilidade de nos fazer sentir seguros. Amados. Validados. Quando buscamos fora o que só pode ser encontrado dentro, começamos a exigir, cobrar, pressionar — e sem perceber entregamos ao parceiro uma responsabilidade que nunca foi dele.</p>
+    <div class="session-block">
+      <div class="session-label">Sessão conjunta — Dr. Bruno e Dra. Karla</div>
+      <div class="session-title">A ferramenta dos 50% — equilíbrio e responsabilidade emocional</div>
+      <div class="session-desc">Cada um é convidado a devolver ao outro o que não lhe pertence — e a assumir o que é seu:</div>
+      <ul class="items-list">
+        <li>Identificar quais responsabilidades emocionais foram colocadas nas mãos do parceiro</li>
+        <li>Diferenciar o que pertence ao relacionamento do que pertence à história individual de cada um</li>
+        <li>Usar a ferramenta dos 50% para restaurar equilíbrio e responsabilidade emocional</li>
+        <li>Construir uma postura mais adulta e mais livre dentro da relação</li>
+      </ul>
+      <span class="tool-badge">Ferramenta sistêmica dos 50%</span>
+    </div>
+  </div>
+
+  <div class="cont-box">
+    <div class="cont-label">Continuação do processo</div>
+    <p class="cont-text">As semanas 6 a 11 seguem o mesmo ritmo — alternando sessões individuais e em dupla — aprofundando comunicação não violenta, sabotadores internos, valores individuais e do casal, até o fechamento com o projeto de vida de vocês dois.</p>
+  </div>
+</div>
+
+<div class="gift-sec">
+  <span class="gift-orn">— ✦ —</span>
+  <div class="gift-title">Um presente meu para vocês</div>
+  <p class="gift-body">A cada 15 dias, uma sessão de presente — com técnicas de expansão da consciência e regulação emocional. Não é mais trabalho. É um espaço para que a transformação pare de acontecer só na cabeça e comece a acontecer no corpo. Na respiração. No silêncio que não precisa mais ser preenchido com conflito.</p>
+</div>
+
+<div class="sec">
+  <div class="sec-label">Tudo que está incluído</div>
+  <div class="incl-grid">
+    <div class="incl-cell">
+      <div class="incl-num">16</div>
+      <div class="incl-title">Sessões terapêuticas</div>
+      <div class="incl-desc">Individuais e em dupla, ao longo de 11 semanas de processo contínuo.</div>
+    </div>
+    <div class="incl-cell">
+      <div class="incl-num">3</div>
+      <div class="incl-title">Diagnósticos</div>
+      <div class="incl-desc">Big Five, Linguagem do Amor e Mapa Emocional — cruzados para o casal.</div>
+    </div>
+    <div class="incl-cell">
+      <div class="incl-num">1</div>
+      <div class="incl-title">Relatório terapêutico</div>
+      <div class="incl-desc">Síntese escrita personalizada com as descobertas e o plano de cada um.</div>
+    </div>
+    <div class="incl-cell">
+      <div class="incl-num">∞</div>
+      <div class="incl-title">Suporte contínuo</div>
+      <div class="incl-desc">Acompanhamento via WhatsApp durante todo o processo.</div>
+    </div>
+  </div>
+</div>
+
+<div class="price-sec">
+  <div class="price-label">Investimento</div>
+  <div class="price-main">R$ 3.997</div>
+  <div class="price-detail">à vista — melhor condição</div>
+  <div class="price-parcel">ou parcelado no cartão com taxa</div>
+  <div class="decision-phrase">Eu escolho um relacionamento adulto,<br>funcional e saudável.</div>
+  <a href="https://checkout.nubank.com.br/WfcH1wDLaGhdrxm" class="cta">Quero começar agora</a>
+  <p class="cta-note">Checkout seguro pelo Nubank. Qualquer dúvida, me chamem antes de fechar.</p>
+</div>
+
+<div class="closing">
+  <p class="closing-quote">"Toda dor é sintoma. Todo sintoma tem origem. E tem remédio. Não importa como isso chegou até vocês. O que importa é que não precisam mais caminhar assim."</p>
+</div>
+
+<div class="footer">
+  <div class="footer-name">Renata Penko Maximiliano</div>
+  <div class="footer-title">Psicanalista e psicoterapeuta · Identidade Relacional</div>
+</div>
+
+</body>
+</html>
